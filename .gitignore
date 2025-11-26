@@ -1,0 +1,9 @@
+*.dcu
+*.~*
+*.exe
+*.csv
+Icon/
+*.bmp
+*.png
+*.local
+*.identcache
